@@ -10,7 +10,7 @@ This repo is public: it must never contain keys, tokens or other secrets. Anythi
 ./init.sh
 ```
 
-Installs base packages, Homebrew, Claude Code and Claude Desktop, VS Code, Ghostty, Spotify, the GitHub CLI, Tailscale and Google Chrome.
+Installs base packages, Homebrew, Claude Code and Claude Desktop, VS Code, Ghostty, Spotify, the GitHub CLI, Clang, Bazel (via Bazelisk), Tailscale and Google Chrome.
 
 Then, in a new shell (so Homebrew is on the `PATH`):
 

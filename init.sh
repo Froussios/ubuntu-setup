@@ -27,6 +27,10 @@ sudo snap install spotify
 
 brew install gh
 
+# Clang, and Bazel through Bazelisk (installs a `bazel` command that fetches the version a project pins)
+sudo apt install -y clang
+brew install bazelisk
+
 # Tailscale
 curl -fsSL https://tailscale.com/install.sh | sh
 # Log in with followup.sh
